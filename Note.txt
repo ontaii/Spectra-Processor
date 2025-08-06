@@ -1,0 +1,22 @@
+------------------   ^_^   ------------------
+Spectra-Processor . V1.01
+This program was written by Dawei Wen.
+If you have any question, please contact:
+E-mail: ontaii@163.com.
+Google Scholar: https://scholar.google.com/citations?hl=ja&user=U13L9sEAAAAJ
+Research Gate:  https://www.researchgate.net/profile/Dawei-Wen-2
+------------------   ^_^   ------------------
+
+
+程序1.01版。
+可计算光谱质心或者平均荧光寿命、面积、峰值波长、三刺激值和色坐标xy。
+在1.00基础上增加以下功能：
+1. 增加三刺激值XYZ的输出；
+2. 增加色坐标xy的输出。
+
+程序1.00版。
+可计算光谱质心或者平均荧光寿命、面积和峰值波长。
+相对于最早期版本有如下改进：
+1. 加入了迅速得到峰值波长的功能；
+2. 改进了操作流程：任务结束后不会窗口闪退，而是处理下一个文件。输入quit可结束程序（窗口内部有提示）。
+3. 纠错能力。输入错误文件名或者目录内不存在的文件名后，会报错提示。
